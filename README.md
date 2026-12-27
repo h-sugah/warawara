@@ -85,9 +85,9 @@ The finished app/installer will be under `src-tauri/target/release/bundle/`, in 
 
 **Linux** (`bundle/deb/`, `bundle/appimage/`, and/or `bundle/rpm/`, depending on `bundle.targets` in `tauri.conf.json`)
 
-- **`.deb`**: `sudo dpkg -i warawara_0.1.0_amd64.deb` (or double-click it in a GUI package installer).
-- **`.rpm`**: `sudo rpm -i warawara-0.1.0.x86_64.rpm` (or the equivalent `dnf install ./warawara-*.rpm`).
-- **`.AppImage`**: mark it executable and run it directly — no installation needed: `chmod +x warawara_0.1.0_amd64.AppImage && ./warawara_0.1.0_amd64.AppImage`.
+- **`.deb`**: `sudo dpkg -i warawara_1.0.1_amd64.deb` (or double-click it in a GUI package installer).
+- **`.rpm`**: `sudo rpm -i warawara-1.0.1.x86_64.rpm` (or the equivalent `dnf install ./warawara-*.rpm`).
+- **`.AppImage`**: mark it executable and run it directly — no installation needed: `chmod +x warawara_1.0.1_amd64.AppImage && ./warawara_1.0.1_amd64.AppImage`.
 
 > Windows and macOS builds have been tested. Linux hasn't been tried yet, but should work the same way with the right [Tauri Linux prerequisites](https://tauri.app/start/prerequisites/) installed.
 
